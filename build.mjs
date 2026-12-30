@@ -192,6 +192,8 @@ ${index}
 
 ${checkedLine()}
 
+[Search by employer or location](${SITE}/canada-new-grad-jobs?${UTM}&utm_content=search)
+
 </div>
 
 ${banner}

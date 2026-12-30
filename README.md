@@ -9,6 +9,8 @@ Every field · from employers' own career pages · updated daily
 
 ✅ Last checked December 29, 2026; closed roles are removed daily. [Is a job still open?](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=ca-list)
 
+[Search by employer or location](https://sawell.app/canada-new-grad-jobs?utm_source=github&utm_medium=list&utm_campaign=ca-list&utm_content=search)
+
 </div>
 
 <p align="center"><strong>😮‍💨 Tired of filling in the same application form again and again?</strong><br>
